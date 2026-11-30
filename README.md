@@ -7,7 +7,7 @@ platform.
 
 - [Terraform](https://www.terraform.io/downloads.html) >= 1.0.3, or >= 1.11 to use
   the write-only secret arguments (`*_wo`)
-- [Go](https://golang.org/doc/install) >= 1.20
+- [Go](https://golang.org/doc/install) >= 1.21; the toolchain version in `go.mod` is downloaded automatically
   **pay attention to install platform compatible version**
 
 ## Using the provider

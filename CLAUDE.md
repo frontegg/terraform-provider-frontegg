@@ -9,7 +9,7 @@ Terraform provider for the Frontegg user management platform, written in Go. Use
 ## Requirements
 
 - **Terraform** >= 1.0.3 (>= 1.11 for write-only `*_wo` secret arguments)
-- **Go** >= 1.20 (install platform-compatible version)
+- **Go** >= 1.21 (install platform-compatible version); the toolchain version in `go.mod` is downloaded automatically
 - `FRONTEGG_CLIENT_ID` and `FRONTEGG_SECRET_KEY` env vars for authentication
 
 ## Common Commands
